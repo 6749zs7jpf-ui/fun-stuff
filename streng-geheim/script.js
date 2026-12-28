@@ -180,7 +180,7 @@ function zeigeGeheimnisTabelle(name, titelRot13) {
   titel.textContent = `✅ Zugriff erlaubt: ${rot13(titelRot13)}`;
 
   const begruessung = document.createElement("p");
-  begruessung.textContent = `Willkommen, Agentin ${name[0].toUpperCase() + name.slice(1)}! Deine Akte enthält ${daten.length} geheime Einträge.`;
+  begruessung.textContent = `Willkommen, Agent:in ${name[0].toUpperCase() + name.slice(1)}! Deine Akte enthält ${daten.length} geheime Einträge.`;
 
   const rahmen = document.createElement("div");
   rahmen.className = "tabellen-rahmen";

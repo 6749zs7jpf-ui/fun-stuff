@@ -1,6 +1,6 @@
 # Streng Geheim – ein Hour-of-Code-Projekt
 
-Eine kleine, vollständig offline nutzbare Website für etwa 12-jährige Schülerinnen. Sie trennt **HTML** (Aufbau), **CSS** (Aussehen) und **JavaScript** (Verhalten und Daten) und verwendet keine Frameworks.
+Eine kleine, vollständig offline nutzbare Website für etwa 12-jährige Schüler:innen. Sie trennt **HTML** (Aufbau), **CSS** (Aussehen) und **JavaScript** (Verhalten und Daten) und verwendet keine Frameworks.
 
 ## Schnellstart
 
@@ -36,7 +36,7 @@ So bleibt der HTML-Aufbau unverändert, während die gesamte Gestaltung ausgetau
 
 ## Titel ändern
 
-In `index.html` können die Schülerinnen zwei Stellen anpassen:
+In `index.html` können die Schüler:innen zwei Stellen anpassen:
 
 ```html
 <title>Streng Geheim</title>
@@ -48,13 +48,13 @@ Mögliche Titel: **Top Secret**, **Meine Geheimnisse** oder eine eigene Idee.
 ## Was steckt in welcher Datei?
 
 - `index.html`: Überschrift, horizontale Linien, Formular, Ausgabebereich
-- `style-dark.css`: elegantes Spioninnen-Theme im Darkmode
+- `style-dark.css`: elegantes Spion:innen-Theme im Darkmode
 - `style-pastell.css`: rosa Pastell-Theme
 - `script.js`: Anmeldedaten, ROT13, Prüfung und Geheimnis-Funktionen
 
 ## Lernziele
 
-Die Schülerinnen entdecken:
+Die Schüler:innen entdecken:
 
 - wie HTML-Elemente eine Seite strukturieren,
 - wie eine externe CSS-Datei das Aussehen komplett verändert,
@@ -70,10 +70,10 @@ Die Schülerinnen entdecken:
 2. **10 Min. – HTML:** Titel austauschen und die zwei `<hr>`-Elemente finden.
 3. **10 Min. – CSS:** Zwischen Dark- und Pastell-Theme wechseln; danach eigene Farben in `:root` testen.
 4. **15 Min. – JavaScript:** `rot13()` untersuchen und eigene Texte in der Browser-Konsole codieren.
-5. **15 Min. – Erweiterung:** Eine vorhandene Agentin verändern oder eine vierte Agentin mit eigener Funktion ergänzen.
+5. **15 Min. – Erweiterung:** Eine vorhandene Agent:in verändern oder eine vierte Agent:in mit eigener Funktion ergänzen.
 6. **5 Min. – Galerie:** Ergebnisse gegenseitig zeigen.
 
-## Eigene Agentin ergänzen
+## Eigene Agent:in ergänzen
 
 ### 1. Passwort codieren
 
@@ -99,7 +99,7 @@ Zwischen zwei Objekten im Array muss ein Komma stehen.
 
 ### 3. Daten und Funktion ergänzen
 
-Unter `geheimnisseRot13` wird ein neuer Bereich `ada: [...]` ergänzt. Anschließend braucht die Agentin ihre Funktion:
+Unter `geheimnisseRot13` wird ein neuer Bereich `ada: [...]` ergänzt. Anschließend braucht die Agent:in ihre Funktion:
 
 ```js
 function zeigeAdasGeheimnisse() {

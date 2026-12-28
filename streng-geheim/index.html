@@ -1,23 +1,25 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ein kleines Geheimagentinnen-Projekt zum Programmierenlernen.">
+  <meta name="description" content="Ein kleines Geheimagent:innen-Projekt zum Programmierenlernen.">
 
-  <!-- Diesen Titel können die Schülerinnen selbst ändern. -->
+  <!-- Diesen Titel können die Schüler:innen selbst ändern. -->
   <title>Streng Geheim</title>
 
   <!-- THEME AUSWÄHLEN:
-       Für den Spioninnen-Darkmode bleibt die nächste Zeile unverändert.
+       Für den Spion:innen-Darkmode bleibt die nächste Zeile unverändert.
        Für das Pastell-Theme: style-dark.css durch style-pastell.css ersetzen. -->
   <link rel="stylesheet" href="style-dark.css">
 </head>
+
 <body>
   <main class="geheimnis-box">
     <header>
       <!-- Auch diese Überschrift darf geändert werden: z. B. "Top Secret". -->
-      <p class="klassifizierung">KLASSIFIZIERT · NUR FÜR AGENTINNEN</p>
+      <p class="klassifizierung">KLASSIFIZIERT · NUR FÜR AGENT:INNEN</p>
       <h1>🕵️‍♀️ Streng Geheim</h1>
       <p class="einleitung">
         Nur wer Name und Codewort kennt, darf das Geheimarchiv öffnen.
@@ -29,25 +31,12 @@
     <form id="login-form" class="login-form" autocomplete="off">
       <div class="formular-feld">
         <label for="name">Name</label>
-        <input
-          id="name"
-          name="name"
-          type="text"
-          placeholder="Dein Agentinnenname"
-          required
-          autofocus
-        >
+        <input id="name" name="name" type="text" placeholder="Dein Agentinnenname" required autofocus>
       </div>
 
       <div class="formular-feld">
         <label for="passwort">Passwort</label>
-        <input
-          id="passwort"
-          name="passwort"
-          type="password"
-          placeholder="Dein geheimes Codewort"
-          required
-        >
+        <input id="passwort" name="passwort" type="password" placeholder="Dein geheimes Codewort" required>
       </div>
 
       <button type="submit">Geheimarchiv öffnen</button>
@@ -73,4 +62,5 @@
 
   <script src="script.js" defer></script>
 </body>
+
 </html>
