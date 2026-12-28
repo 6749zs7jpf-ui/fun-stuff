@@ -1,0 +1,247 @@
+/*
+  THEME 2: Pastell und Rosa für "Meine Geheimnisse".
+  Nur der Dateiname im <link>-Element der index.html muss geändert werden.
+*/
+
+:root {
+  --hintergrund: #fff5fb;
+  --karte: rgba(255, 255, 255, 0.9);
+  --text: #56364f;
+  --leise: #7a6174;
+  --rosa: #e88fba;
+  --rosa-dunkel: #9e4f79;
+  --lavendel: #c7b6f3;
+  --mint: #bce8dc;
+  --linie: #dfa0c6;
+  --fehler: #b92352;
+  --fehler-hintergrund: #fff0f3;
+  --erfolg-hintergrund: #f4fff9;
+  --schatten: rgba(131, 73, 109, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 16px;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 12% 16%, rgba(199, 182, 243, 0.72) 0 85px, transparent 86px),
+    radial-gradient(circle at 88% 82%, rgba(188, 232, 220, 0.72) 0 110px, transparent 111px),
+    linear-gradient(145deg, #fff6fb, #f7f0ff 52%, #eefcf8);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.geheimnis-box {
+  width: min(760px, 100%);
+  padding: clamp(24px, 5vw, 48px);
+  border: 3px solid rgba(255, 255, 255, 0.92);
+  border-radius: 30px;
+  background: var(--karte);
+  box-shadow: 0 24px 65px var(--schatten);
+  backdrop-filter: blur(8px);
+}
+
+header {
+  text-align: center;
+}
+
+.klassifizierung {
+  margin: 0 0 8px;
+  color: var(--rosa-dunkel);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 0;
+  color: var(--rosa-dunkel);
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  letter-spacing: 0.03em;
+  text-shadow: 3px 3px 0 #f8d7e8;
+}
+
+.einleitung {
+  max-width: 520px;
+  margin: 16px auto 0;
+  color: var(--leise);
+  line-height: 1.6;
+}
+
+.trennlinie {
+  width: 75%;
+  height: 3px;
+  margin: 28px auto;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--lavendel), var(--linie), var(--mint), transparent);
+}
+
+.login-form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.formular-feld {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--rosa-dunkel);
+  font-weight: 800;
+}
+
+input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 2px solid #efd0e1;
+  border-radius: 14px;
+  color: var(--text);
+  background: #fffafd;
+  font: inherit;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+input::placeholder {
+  color: #a88d9e;
+}
+
+input:focus {
+  border-color: var(--rosa);
+  box-shadow: 0 0 0 5px rgba(232, 143, 186, 0.18);
+}
+
+button {
+  width: 100%;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--rosa), #bd9bea);
+  box-shadow: 0 7px 18px rgba(197, 113, 159, 0.25);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:hover {
+  box-shadow: 0 10px 22px rgba(197, 113, 159, 0.34);
+  transform: translateY(-2px) rotate(-0.3deg);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.formular-hinweis {
+  margin: 10px 0 0;
+  color: var(--leise);
+  font-size: 0.86rem;
+  text-align: center;
+}
+
+.ausgabe {
+  padding: 18px;
+  border-radius: 18px;
+  line-height: 1.55;
+}
+
+.ausgabe.info {
+  border: 2px dashed #d8bde8;
+  color: var(--leise);
+  background: #fbf7ff;
+  text-align: center;
+}
+
+.ausgabe.fehler {
+  border: 2px solid #ef7898;
+  color: var(--fehler);
+  background: var(--fehler-hintergrund);
+  font-weight: 800;
+  text-align: center;
+}
+
+.ausgabe.erfolg {
+  border: 2px solid #a9dfcf;
+  background: var(--erfolg-hintergrund);
+}
+
+.ausgabe h2 {
+  margin-top: 0;
+  color: var(--rosa-dunkel);
+}
+
+.tabellen-rahmen {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid #efd6e5;
+  border-radius: 14px;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f0deea;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: #79425f;
+  background: #faeaf3;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+td:first-child {
+  white-space: nowrap;
+  background: #fbf5ff;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+footer {
+  margin-top: 28px;
+  color: var(--leise);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (max-width: 540px) {
+  body {
+    padding: 12px;
+  }
+
+  .geheimnis-box {
+    padding: 24px 18px;
+  }
+
+  .trennlinie {
+    width: 75%;
+    margin: 22px auto;
+  }
+
+  th,
+  td {
+    padding: 9px;
+  }
+}
