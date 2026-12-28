@@ -1,0 +1,234 @@
+/*
+  THEME 1: Eleganter Darkmode für "Top Secret" oder "Spioninnen".
+  Die Variablen oben sind ein guter Ort für erste Farbexperimente.
+*/
+
+:root {
+  --hintergrund: #07111f;
+  --karte: #101d2e;
+  --karte-hell: #17283d;
+  --text: #eef7ff;
+  --leise: #a9bdd0;
+  --akzent: #64ffb8;
+  --akzent-dunkel: #092f25;
+  --linie: #47c992;
+  --fehler: #ff6b7d;
+  --fehler-hintergrund: #3a1520;
+  --erfolg-hintergrund: #0d3027;
+  --schatten: rgba(0, 0, 0, 0.42);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 16px;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, #15304d 0, transparent 34%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.018) 0 2px, transparent 2px 10px),
+    var(--hintergrund);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.geheimnis-box {
+  width: min(760px, 100%);
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px solid rgba(100, 255, 184, 0.42);
+  border-radius: 22px;
+  background: linear-gradient(160deg, var(--karte), #0b1625);
+  box-shadow: 0 24px 70px var(--schatten);
+}
+
+header {
+  text-align: center;
+}
+
+.klassifizierung {
+  margin: 0 0 8px;
+  color: var(--akzent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 22px rgba(100, 255, 184, 0.18);
+}
+
+.einleitung {
+  max-width: 520px;
+  margin: 16px auto 0;
+  color: var(--leise);
+  line-height: 1.6;
+}
+
+.trennlinie {
+  width: 75%;
+  height: 1px;
+  margin: 28px auto;
+  border: 0;
+  background: linear-gradient(90deg, transparent, var(--linie), transparent);
+}
+
+.login-form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.formular-feld {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--akzent);
+  font-weight: 800;
+}
+
+input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #34506b;
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--karte-hell);
+  font: inherit;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+input::placeholder {
+  color: #8295a8;
+}
+
+input:focus {
+  border-color: var(--akzent);
+  box-shadow: 0 0 0 4px rgba(100, 255, 184, 0.13);
+}
+
+button {
+  width: 100%;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 10px;
+  color: #061a13;
+  background: var(--akzent);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.formular-hinweis {
+  margin: 10px 0 0;
+  color: var(--leise);
+  font-size: 0.86rem;
+  text-align: center;
+}
+
+.ausgabe {
+  padding: 18px;
+  border-radius: 12px;
+  line-height: 1.55;
+}
+
+.ausgabe.info {
+  border: 1px dashed #46627d;
+  color: var(--leise);
+  background: rgba(23, 40, 61, 0.65);
+  text-align: center;
+}
+
+.ausgabe.fehler {
+  border: 2px solid var(--fehler);
+  color: #ffdbe0;
+  background: var(--fehler-hintergrund);
+  font-weight: 800;
+  text-align: center;
+}
+
+.ausgabe.erfolg {
+  border: 1px solid var(--linie);
+  background: var(--erfolg-hintergrund);
+}
+
+.ausgabe h2 {
+  margin-top: 0;
+  color: var(--akzent);
+}
+
+.tabellen-rahmen {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(169, 189, 208, 0.22);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--akzent);
+  background: rgba(7, 17, 31, 0.48);
+}
+
+td:first-child {
+  white-space: nowrap;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+footer {
+  margin-top: 28px;
+  color: var(--leise);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media (max-width: 540px) {
+  body {
+    padding: 12px;
+  }
+
+  .geheimnis-box {
+    padding: 24px 18px;
+  }
+
+  .trennlinie {
+    width: 75%;
+    margin: 22px auto;
+  }
+
+  th,
+  td {
+    padding: 9px;
+  }
+}

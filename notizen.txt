@@ -1,0 +1,26 @@
+Streng Geheim
+-------------
+Lass uns ein lustiges, spannendes und interessantes Projekt für 12-jährige Schülerinnen bauen, mit dem sie an die Programmierung herangeführt werden sollen.
+Eine WebSeite aus HTML, CSS und plain vanilla JavaScript.
+HTML, CSS und JS in getrennten Dateien, um Layout, Style und Funktionalität zu demonstrieren und voneinander zu trennen. Und die Möglichkeit zu geben, den Style oder die Funktionalität leicht auszutauschen. 
+Titel der WebSite: Streng Geheim oder Top Secret oder Meine Geheimnisse - den können die Schülerinnen selbst wählen und entsprechend austauschen.
+Zwei unterschiedliche CSS-Dateien, einmal als eleganter DarkMode, passend zum Thema "Top Secret" oder "Spione".
+Und ein weiteres eher Pastell und rosa gehaltenes Theme, was eher zu "Meine Geheimnisse" passt.
+Da es zwei CSS-Dateien sind, können die Schülerinnen sich ein Theme aussuchen und das in der HTML Datei einbinden.
+Unter der Überschrift eine horizontale Linie über 75% Breite.
+Darunter ein Eingabeformular mit 2 Feldern: "Name" und "Passwort".
+Name und zugehöriges Passwort sollen im JavaScript gespeichert werden, z.B. als JSON.
+Damit das Passwort nicht zu öffentlich ist, soll es per ROT13 verschlüsselt werden.
+Darunter wieder eine horizontale Linie.
+Darunter wird im Fehlerfall ein Fehlertext angezeigt: "Du bist nicht berechtigt die Geheimnisse zu sehen" - oder sinngemäß. Als Fehler formatiert und klar erkennbar.
+Falls Name und Passwort richtig sind, soll stattdessen das entsprechende Geheimnis angezeigt werden.
+Dies passiert mittels einer entsprechenden JavaScript Funktion.
+Je Name / Passwort Kombination kann eine eigene Funktion aufgerufen werden.
+Diese Funktion kann z.B. eine Tabelle erzeugen, in der geheime Botschaften oder Bilder oder links zu Bildern oder anderen WebSeiten enthalten sind.
+Damit die Geheimnisse auch geheim bleiben, sollen diese mittels ROT13 verschlüsselt werden.
+Dadurch lernen die Schülerinnen, wie Funktionen definiert und aufgerufen werden.
+Die HTML-Datei soll per Doppelklick aufgerufen werden, ohne WebServer und externe Frameworks.
+Die Geheimnisse können sicherlich in JavaScript Dateien gespeichert werden, z.B. in JSON, und per ROT13 verschlüsselt sein.
+
+
+
