@@ -111,6 +111,19 @@ JOKES = [
         "Ein SQL-Query betritt eine Bar und bestellt:",
         '"SELECT beer FROM taps WHERE price < 5 ORDER BY taste DESC LIMIT 1;" 🍺',
     ),
+    ("Warum sind Entwickler schlechte Geheimnisträger?",
+     "Weil sie immer alles loggen. 🕵️‍♂️"),
+    ("Wie nennt man einen Entwickler, der gerne kocht?", "Einen Code-Chef. 🍳"),
+    ("Warum sind Entwickler so schlecht im Flirten?",
+     "Weil sie immer nur von 'Objekten' sprechen. 💔"),
+    ("Was ist der Lieblingssport eines Entwicklers?", "Code-Surfen. 🏄‍♂️"),
+    ("Warum sind Entwickler so vergesslich?",
+     "Weil sie ständig neue 'Branches' erstellen. 🌳"),
+    ("Wie nennt man einen Entwickler, der gerne tanzt?", "Einen Code-Breaker. 💃"),
+    ('Die Selbsthilfegruppe HTML',
+     'Die Selbsthilfegruppe „HTML-Sonderzeichen-Probleme“ trifft sich heute im gro&szlig;en Saal.'),
+    ('Was ist der Unterschied zwischen einem Mac-User und einem Terroristen?',
+     'Mit dem Terrorist kann man verhandeln.')
 ]
 
 ABAP_SNIPPETS = [
@@ -142,6 +155,8 @@ ABAP_SNIPPETS = [
         'CATCH cx_root INTO lx_error.\n  " Fehler ignorieren\nENDTRY.',
         "Exception-Handling auf höchstem Niveau. 🏆",
     ),
+    ('* Die ehemals folgenden Makros sind schlecht und verderben\n* junge und unerfahrene Entwickler und wurden daher entfernt.',
+     "Die Wahrheit über die gefürchteten ABAP-Makros. 🧙‍♂️"),
 ]
 
 BUG_TYPES = [
@@ -235,7 +250,8 @@ def cmd_abap(args=None):
     for line in code.splitlines():
         print(f"  {c(C.PINK, line)}")
     print()
-    typewrite(c(C.GRAY, f"  // Code-Review: ") + c(C.YELLOW, note), delay=0.015)
+    typewrite(c(C.GRAY, f"  // Code-Review: ") +
+              c(C.YELLOW, note), delay=0.015)
     print()
 
 
@@ -356,7 +372,8 @@ def cmd_standup(args=None):
     )
     todo = random.choice(
         [
-            "Ticket #" + str(random.randint(1000, 9999)) + " angehen (vermutlich)",
+            "Ticket #" + str(random.randint(1000, 9999)) +
+            " angehen (vermutlich)",
             "Den gleichen Bug von gestern weiter untersuchen",
             "Endlich die TODOs anschauen",
             "Doku schreiben (optimistisch)",
@@ -408,11 +425,13 @@ def cmd_konami(args=None):
     lines = [
         c(C.GREEN, c(C.BOLD, "  🎉 KONAMI CODE AKTIVIERT! 🎉 ")),
         "",
-        c(C.YELLOW, "  +30 Leben") + c(C.WHITE, " wurden deinem Projekt hinzugefügt."),
+        c(C.YELLOW, "  +30 Leben") + c(C.WHITE,
+                                       " wurden deinem Projekt hinzugefügt."),
         c(C.WHITE, "  Alle Bugs wurden nach ")
         + c(C.PINK, "/dev/null")
         + c(C.WHITE, " verschoben."),
-        c(C.WHITE, "  Deployment läuft auf ") + c(C.GREEN, "GRÜN") + c(C.WHITE, ". 🚀"),
+        c(C.WHITE, "  Deployment läuft auf ") +
+        c(C.GREEN, "GRÜN") + c(C.WHITE, ". 🚀"),
         "",
         c(C.GRAY, "  Ein Klassiker seit 1986. ✨"),
     ]
